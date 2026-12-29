@@ -210,7 +210,7 @@ go get github.com/bobadilla-tech/go-ip-intelligence/ipi
 
 ## Companies using this in production
 
-- requiems.xyz
+- requiemsapi.com
 
 ### Usage
 
